@@ -4,7 +4,7 @@ The [VarInt](https://github.com/SonicBlue22/MCSharp/blob/master/Variables/VarInt
 
 ## Defined Operators
 | Operator | Operand | Result |
-|   ----   |   :-:   |  ----  |
+|   ----   |   :--   |  :---  |
 | `+`      | `int` | `int` |
 | `+=`     | `int` | `int` |
 | `-`      | `int` | `int` |
