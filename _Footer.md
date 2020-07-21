@@ -1,1 +1,1 @@
-[Home](https://github.com/SonicBlue22/MCSharp/wiki)
+[Home](https://github.com/SonicBlue22/MCSharp/wiki) | [Documentation](https://github.com/SonicBlue22/MCSharp/wiki/)
