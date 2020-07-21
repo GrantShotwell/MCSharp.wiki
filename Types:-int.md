@@ -15,3 +15,8 @@ The [VarInt](https://github.com/SonicBlue22/MCSharp/blob/master/Variables/VarInt
 | `/=`     | `int` |
 | `%`      | `int` |
 | `%=`     | `int` |
+| `<`      | `int` |
+| `<=`     | `int` |
+| `==`     | `int` |
+| `>`      | `int` |
+| `>=`     | `int` |
