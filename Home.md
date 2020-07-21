@@ -1,0 +1,2 @@
+Welcome to **MCSharp**! This program was created to make datapack creation much easier.
+Before you use, it is recommended that you are already familiar with both C# and Minecraft Commands already, because this wiki will assume you are.
