@@ -4,6 +4,6 @@ The [VarBool](https://github.com/SonicBlue22/MCSharp/blob/master/Variables/VarIn
 
 ## Defined Operators
 | Operator | Operand | Result |
-|   ----   |   :-:   |  :--:  |
+|   ----   |   :--   |  :---  |
 | `&&`     | `bool` | `bool` |
 | `!`      |   | `bool` |
