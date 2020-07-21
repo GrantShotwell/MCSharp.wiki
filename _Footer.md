@@ -1,0 +1,1 @@
+[Home](https://github.com/SonicBlue22/MCSharp/wiki)
