@@ -59,3 +59,17 @@ A method is code that does something; usually to the given arguments or the obje
 
 # Built-in Library
 Many types are built-in to run the various commands Minecraft has.
+
+## Primitives
+* [int](https://github.com/SonicBlue22/MCSharp/wiki/Types:-int)
+* [bool](https://github.com/SonicBlue22/MCSharp/wiki/Types:-bool)
+* [string](https://github.com/SonicBlue22/MCSharp/wiki/Types:-string)
+* [selector](https://github.com/SonicBlue22/MCSharp/wiki/Types:-selector)
+* [objective](https://github.com/SonicBlue22/MCSharp/wiki/Types:-objective)
+* [JSON](https://github.com/SonicBlue22/MCSharp/wiki/Types:-JSON)
+
+## Static Objects
+* [World](https://github.com/SonicBlue22/MCSharp/wiki/Types:-World)
+* [Scoreboard](https://github.com/SonicBlue22/MCSharp/wiki/Types:-Scoreboard)
+* [Titles](https://github.com/SonicBlue22/MCSharp/wiki/Types:-Titles)
+* [Chat](https://github.com/SonicBlue22/MCSharp/wiki/Types:-Chat)
