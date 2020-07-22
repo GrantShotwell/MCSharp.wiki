@@ -23,6 +23,9 @@ This is how your 'Program' class should look:
         
     }
 
+## Compiling Your MCSharp Code
+Simply open the MCSharp.exe program and run 'compile' or 'c', and the datapack will be created from your `.mcsharp` files.
+
 # Syntax
 The syntax for MCSharp has been designed to be as close as possible to C# syntax.
 
