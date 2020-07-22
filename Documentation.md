@@ -1,3 +1,28 @@
+# Creating a Datapack
+## Program Settings
+In the settings.txt file, make sure you have defined a datapack folder and name.
+
+    // ex. C:\Users\___\AppData\Roaming\.minecraft\saves\___\datapacks
+    default_datapacks_folder = C:\Users\USER_FOLDER\AppData\Roaming\.minecraft\saves\WORLD_NAME\datapacks
+    // ex. example-datapack
+    default_datapack_name = DATAPACK_NAME
+
+## `.mcsharp` File Location
+All `.mcsharp` files should be located in `datapacks\DATAPACK_NAME\data\DATAPACK_ID\scripts
+
+## Program.mcsharp
+This is how your 'Program' class should look:
+
+    public static struct Program {
+        
+        // Runs a single time on datapack load, before Main().
+        public static void Load() { }
+        
+        // Runs every tick.
+        public static void Main() { }
+        
+    }
+
 # Syntax
 The syntax for MCSharp has been designed to be as close as possible to C# syntax.
 
