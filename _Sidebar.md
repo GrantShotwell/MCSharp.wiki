@@ -1,7 +1,9 @@
 [[Home]]
 
-[[Creating a Datapack|Documentation#creating-a-datapack]]
+[[Documentation]]
 
-[[Syntax|Documentation#syntax]]
+* [[Creating a Datapack|Documentation#creating-a-datapack]]
 
-[[Library|Documentation#built-in-library]]
+* [[Syntax|Documentation#syntax]]
+
+* [[Library|Documentation#built-in-library]]
