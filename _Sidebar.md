@@ -1,5 +1,7 @@
-[Home](https://github.com/SonicBlue22/MCSharp/wiki)
+[[Home]]
 
-[Syntax](https://github.com/SonicBlue22/MCSharp/wiki/Documentation#syntax)
+[[Creating a Datapack|Documentation#creating-a-datapack]]
 
-[Library](https://github.com/SonicBlue22/MCSharp/wiki/Documentation#built-in-library)
+[[Syntax|Documentation#syntax]]
+
+[[Library|Documentation#built-in-library]]
