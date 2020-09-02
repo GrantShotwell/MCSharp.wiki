@@ -36,12 +36,26 @@ Simply open the MCSharp.exe program and run 'compile' or 'c', and the datapack w
 The syntax for MCSharp has been designed to be as close as possible to C# syntax.
 
 ## Classes and Structs
-Structs represent a set of variables, while classes represent an entity that holds a set of variables.
-(Note: classes have not been implemented yet.)
+Structs represent a set of variables, while classes represent an entity that holds a set of variables. This means that while struct objects do not need an in-game entity to exist, class objects can be created on a per-entity basis or in a linked list.
 
 ### Structs
+Structs represent a set of variables.
+```c#
+public struct MyStruct { int x = 1; int y = 2; }
+public static struct Program {
+    public static void Load() {
+        // This code:
+        MyStruct myStruct = new MyStruct();
+        // Is equivalent to this code:
+        int x = 1;
+        int y = 2;
+        // (except for a difference in scope)
+    }
+}
+```
+
 #### Definition
-Struct can be defined and used the same way as C# types.
+Structs can be defined the same way as C# types.
 
 ```c#
 public struct MyStruct {
@@ -49,8 +63,13 @@ public struct MyStruct {
 }
 ```
 
-#### Initialization
-Structs can be initialized by using a constructor.
+### Classes
+(Classes have not been implemented yet.)
+
+Classes represent a selector that points to one or more entities that store objective-based primitives. If a selector grabs more than one entity for the object, the values will be added together.
+
+#### Definition
+(wip)
 
 ## Members
 Members (fields, properties, methods) can be defined and used in the same way as C# members.
