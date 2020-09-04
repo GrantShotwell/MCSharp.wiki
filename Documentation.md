@@ -36,7 +36,7 @@ Simply open the MCSharp.exe program and run 'compile' or 'c', and the datapack w
 The syntax for MCSharp has been designed to be as close as possible to C# syntax.
 
 ## Classes and Structs
-Structs represent a set of variables, while classes represent an entity that holds a set of variables. This means that while struct objects do not need an in-game entity to exist, class objects can be created on a per-entity basis or in a linked list.
+Structs represent a set of variables, while classes represent an entity ('referenced' by a selector) that holds a set of variables.
 
 ### Structs
 Structs represent a set of variables.
@@ -70,6 +70,14 @@ Classes represent a selector that points to one or more entities that store obje
 
 #### Definition
 (wip)
+
+### Important Distinctions
+
+Because struct types are a "static" set of variables, they are more efficient to exist in-game than class types which are in-game entities.
+
+Class objects can be created in any amount because the `/summon` command exists, but the amount of struct objects are limited to how many you are willing to define individually in your code.
+
+Passing a struct object to/from some method involves passing each field one-by-one. Passing a class object involves passing its object id, which will be used by a selector. This also includes the `this` variable.
 
 ## Members
 Members (fields, properties, methods) can be defined and used in the same way as C# members.
