@@ -77,7 +77,7 @@ Because struct types are a "static" set of variables, they are more efficient to
 
 Class objects can be created in any amount because the `/summon` command exists, but the amount of struct objects are limited to how many you are willing to define individually in your code.
 
-Passing a struct object to/from some method involves passing each field one-by-one. Passing a class object involves passing its object id, which will be used by a selector. This also includes the `this` variable.
+Passing a struct object to/from some method involves passing each field one-by-one. Passing a class object involves passing its object id, which will be used by a selector.
 
 ## Members
 Members (fields, properties, methods) can be defined and used in the same way as C# members.
