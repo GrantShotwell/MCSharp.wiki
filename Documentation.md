@@ -45,7 +45,7 @@ public struct MyStruct { int x = 1; int y = 2; }
 public static struct Program {
     public static void Load() {
         // This code:
-        MyStruct myStruct = new MyStruct();
+        MyStruct myStruct;
         // Is equivalent to this code:
         int x = 1;
         int y = 2;
